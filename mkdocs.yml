@@ -1,0 +1,13 @@
+site_name: Retriever
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - The Setup: setup.md
+  - Authoring: authoring.md
+  - Build & Theme: build-theme.md
+  - Search: search.md
+  - PDF Output: pdf-output.md
+  - Quality Gates: quality-gates.md
+  - CI/CD: ci-cd.md
+  - Reflection: reflection.md

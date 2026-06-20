@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"C:\\\\Users\\\\akmer\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\" --version)",
+      "PowerShell(& \"C:\\\\Users\\\\akmer\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\Scripts\\\\pip.exe\" --version)",
+      "PowerShell(pip install mkdocs-material)",
+      "PowerShell($env:PATH = [Environment]::GetEnvironmentVariable\\(\"PATH\",\"User\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"PATH\",\"Machine\"\\); pip install mkdocs-material)",
+      "PowerShell($env:PATH = [Environment]::GetEnvironmentVariable\\(\"PATH\",\"User\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"PATH\",\"Machine\"\\); pip freeze)",
+      "PowerShell($env:PATH = [Environment]::GetEnvironmentVariable\\(\"PATH\",\"User\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"PATH\",\"Machine\"\\); Set-Location \"C:\\\\Users\\\\akmer\\\\OneDrive\\\\Documents\\\\claude\\\\retriever\"; mkdocs serve)",
+      "PowerShell(gh --version)",
+      "PowerShell(winget --version)",
+      "PowerShell(winget install --id GitHub.cli --silent --accept-package-agreements --accept-source-agreements)",
+      "PowerShell($env:PATH = [Environment]::GetEnvironmentVariable\\(\"PATH\",\"User\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"PATH\",\"Machine\"\\); gh --version; gh auth status)",
+      "PowerShell($env:PATH = [Environment]::GetEnvironmentVariable\\(\"PATH\",\"User\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"PATH\",\"Machine\"\\); gh auth status)",
+      "PowerShell($env:PATH = [Environment]::GetEnvironmentVariable\\(\"PATH\",\"User\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"PATH\",\"Machine\"\\); Set-Location \"C:\\\\Users\\\\akmer\\\\OneDrive\\\\Documents\\\\claude\\\\retriever\"; git init; git add .; git commit -m \"Initial skeleton: MkDocs + Material, 8-page nav, requirements.txt\")"
+    ]
+  }
+}
